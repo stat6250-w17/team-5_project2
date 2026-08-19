@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_analysis_mf",
+  "source_file": "STAT6250-01_w17-team-5_project2_data_analysis_by_MF.sas",
+  "source_blob_sha": "c31d9841253f7f7aba9182c1b62e8d045b3ff14c",
+  "source_commit": "bcb81dbfabbb712082de82016eb4e9b6d8fa6dfe",
+  "notes": "MF's three research questions (PROC PRINT filtered by year, PROC MEANS with a two-way CLASS, PROC SUMMARY with an OUTPUT dataset of per-university means across five performance attributes) run unmodified. autoexec.sas inlines the CWUR_Times_analytic_file/_sorted build (mock cwurData/timesData DATALINES matching the real .xls schemas, plus upstream's own PROC SORT/FORMAT/rename steps) with the same world_rank/national_rank character-type fix documented in t001's meta.json, since upstream's own code throws a type-mismatch error building this exact dataset otherwise."
+}

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T02:10:00Z",
+  "_captured_run_id": "r_7bc4bb6557d4484b923b8723e857e1f7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA cwurData_raw",
+    "NOTE: DATA CWUR_Times_analytic_file",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC PRINT completed: 13 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

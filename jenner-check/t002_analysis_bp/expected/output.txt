@@ -1,0 +1,88 @@
+Research Question 1:Which University's scored highest ranking incompare to organizational population? Is there any correlation between highest total_score of Univesity and student to staff ratio?
+  Rationale: This will help investigate and determine the most contributing factor for the university ranking scheme.
+             Is there any correlation between University's highest total_score and student to staff ratio?
+
+                    The CORR Procedure
+              2 Variables:    total_score   student_staff_ratio
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+total_score                 8  95.10000   1.11995  760.80000  92.80000  96.10000
+student_staff_ratio         8   8.45000   1.60890   67.60000   6.80000  11.80000
+   Pearson Correlation Coefficients, N = 8
+          Prob > |r| under H0: Rho=0
+            total_score  student_staff_ratio
+--------  --------  --------
+total_score   1.00000  -0.61285
+              .       0.1062
+student_staff_ratio  -0.61285   1.00000
+            0.1062      .
+
+Observation1: Correlation plots reveal there are no strong correlations between highest total_score and student to staff ratio.
+Observation2: Correlation plot indicates 25% correlation between Total_score and student to staff ratio. For future work will be to add other regression techniques to model this dataset.
+              Research Question 2: Does highest total_score unniversity exhibits also largest publication?
+Rationale: Perform exploratory analysis to reveal from data, if an university does more research and publishes then they rank highest.
+
+                    The CORR Procedure
+                     2 Variables:    total_score   award
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+total_score         8  79.97500  12.38810  639.80000  71.90000  100.00000
+award               8  88.97500  10.67075  711.80000  72.20000  100.00000
+   Pearson Correlation Coefficients, N = 8
+          Prob > |r| under H0: Rho=0
+            total_score     award
+--------  --------  --------
+total_score   1.00000   0.61775
+              .       0.1027
+award      0.61775   1.00000
+            0.1027      .
+
+Observation1: Yes, various plots indicated that there is a very strong correlation between total_score and Publications.
+Observation2: Correlation plot indicates 83.20% correlation between Total_score and publications . For future work will be to add other regression techniques to model this dataset.
+Research Question 3: What impacts the most in the University Ranking scheme? Which variable is the best predictor for the highest Univesity Rank(i.e hici,award,or alumni)?
+                  Rationale: Determine the most contributing factor for the university ranking scheme.
+
+
+Observation 1: Analysis shows that the strongest predictor of universities highest ranking was based on the number of highly cited researchers.
+Observation2: Correlation plot indicates 87.10% correlation between Total_score and hici, 83.2% between Total_score and awards, 76.92 between total_score and alumni. Linear Regression plots shows 69.20% adjusted RSquare (indicates linearly fitted).
+Observation3: Correlation plot indicates 62% correlation between Total_score and publication. For future work will be to add other regression techniques to model this dataset.
+Research Question 3: What impacts the most in the University Ranking scheme? Which variable is the best predictor for the highest Univesity Rank(i.e hici,award,or alumni)?
+                  Rationale: Determine the most contributing factor for the university ranking scheme.
+
+                    The CORR Procedure
+          5 Variables:    total_score   award   hici   alumni   publications
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+total_score          8  79.97500  12.38810  639.80000  71.90000  100.00000
+award                8  88.97500  10.67075  711.80000  72.20000  100.00000
+hici                 8  77.16250  19.63597  617.30000  53.30000  100.00000
+alumni               8  80.16250  25.56957  641.30000  41.10000  100.00000
+publications         8  78.46250  13.33780  627.70000  69.60000  100.00000
+   Pearson Correlation Coefficients, N = 8
+          Prob > |r| under H0: Rho=0
+            total_score     award      hici    alumni  publications
+--------  --------  --------  --------  --------  --------
+total_score   1.00000   0.61775   0.72978   0.46222   0.99912
+              .       0.1027    0.0399    0.2489    <.0001
+award      0.61775   1.00000  -0.07088   0.97399   0.58730
+            0.1027      .       0.8675    <.0001    0.1258
+hici       0.72978  -0.07088   1.00000  -0.26658   0.75673
+            0.0399    0.8675      .       0.5233    0.0297
+alumni     0.46222   0.97399  -0.26658   1.00000   0.42672
+            0.2489    <.0001    0.5233      .       0.2917
+publications   0.99912   0.58730   0.75673   0.42672   1.00000
+            <.0001    0.1258    0.0297    0.2917      .
+
+Observation 1: Analysis shows that the strongest predictor of universities highest ranking was based on the number of highly cited researchers.
+Observation2: Correlation plot indicates 87.10% correlation between Total_score and hici, 83.2% between Total_score and awards, 76.92 between total_score and alumni. Linear Regression plots shows 69.20% adjusted RSquare (indicates linearly fitted).
+Observation3: Correlation plot indicates 62% correlation between Total_score and publication. For future work will be to add other regression techniques to model this dataset.
+Research Question 3: What impacts the most in the University Ranking scheme? Which variable is the best predictor for the highest Univesity Rank(i.e hici,award,or alumni)?
+                  Rationale: Determine the most contributing factor for the university ranking scheme.
+
+
+Observation 1: Analysis shows that the strongest predictor of universities highest ranking was based on the number of highly cited researchers.
+Observation2: Correlation plot indicates 87.10% correlation between Total_score and hici, 83.2% between Total_score and awards, 76.92 between total_score and alumni. Linear Regression plots shows 69.20% adjusted RSquare (indicates linearly fitted).
+Observation3: Correlation plot indicates 62% correlation between Total_score and publication. For future work will be to add other regression techniques to model this dataset.

@@ -1,0 +1,87 @@
+                  Research Question 1. Which countries performed the best among top 100 Universities?
+Rationale: With this we can predict if the countrys education system impact the rankings or it is just college based and has no link with the country.
+
+
+  Obs    world_rank                        university_name  country  year
+-----  ------------  -------------------------------------  -------  ----
+    2             1  Harvard_University                     USA      2015
+    4             2  Stanford_University                    USA      2015
+    5             3  Massachusetts_Institute_of_Technology  USA      2015
+    7             4  California_Institute_of_Technology     USA      2015
+
+
+Observation 1: From the results it is clear that almost all countries have secured a place in top 100 universities which include USA, Australia, UK, Japan, France, etc. 
+Observation 2: Another observation is that USA is the highest country with the best ranking universities in top 100
+Research Question 2. What is the range of total score for high (1-100), medium (101-400) and low (401-1000) ranked Universities?
+Rationale: This would help the Universities to analyze their scores of previous years and set a goal for future in order to achieve a high ranking.
+
+
+  Obs  world_rank                        university_name                   country  total_score  year
+-----  ----------  -------------------------------------  ------------------------  -----------  ----
+world_rank=           1
+year=2015
+
+  Obs  world_rank                        university_name                   country  total_score  year  
+    1              Harvard_University                     United_States_of_America         95.8  2015
+    2              Harvard_University                     United_States_of_America         95.8  2015
+
+world_rank=           2
+year=2015
+
+  Obs  world_rank                        university_name                   country  total_score  year  
+    1              Stanford_University                    United_States_of_America         94.2  2015
+    2              Stanford_University                    United_States_of_America         94.2  2015
+
+world_rank=           3
+year=2015
+
+  Obs  world_rank                        university_name                   country  total_score  year  
+    1              California_Institute_of_Technology     United_States_of_America         95.4  2015
+    2              California_Institute_of_Technology     United_States_of_America         95.4  2015
+
+world_rank=           4
+year=2015
+
+  Obs  world_rank                        university_name                   country  total_score  year  
+    1              Massachusetts_Institute_of_Technology  United_States_of_America         95.6  2015
+    2              Massachusetts_Institute_of_Technology  United_States_of_America         95.6  2015
+
+world_rank=           5
+year=2012
+
+  Obs  world_rank                        university_name                   country  total_score  year  
+    1              California_Institute_of_Technology     USA                             85.21  2012
+
+
+Observation 1 : From the output, the Universities can analyze their score position for each year and see if they fall under High, Medium or Low rankings.
+Observation 2 : As an example, California Institute of Technology University's total_score over the years from 94.8 in 2012 to 95.2 in 2016. Based on these results universities can work on their scores over the years and make their ranking consistent.
+  Research Question 3. Does the citations done by the students in a University correlates with the quality of faculty?
+        Rationale: This data can be useful identify that quality of teaching results in more citations or not. 
+
+                                                  The MEANS Procedure
+
+                                         Analysis Variable : quality_of_faculty
+
+                                                           N
+        university_name                                  Obs              N           Mean        Std Dev        Minimum        Maximum
+        -------------------------------------------------------------------------------------------------------------------------------
+        California_Institute_of_Technology                 2              2     97.0000000      0.0000000     97.0000000     97.0000000
+        Harvard_University                                 2              2     99.5000000      0.0000000     99.5000000     99.5000000
+        Massachusetts_Institute_of_Technology              2              2     97.8000000      0.0000000     97.8000000     97.8000000
+        Stanford_University                                2              2     95.5000000      0.0000000     95.5000000     95.5000000
+        -------------------------------------------------------------------------------------------------------------------------------
+
+                                             Analysis Variable : citations
+
+                                                           N
+        university_name                                  Obs              N           Mean        Std Dev        Minimum        Maximum
+        -------------------------------------------------------------------------------------------------------------------------------
+        California_Institute_of_Technology                 2              2     99.5000000      0.0000000     99.5000000     99.5000000
+        Harvard_University                                 2              2     98.5000000      0.0000000     98.5000000     98.5000000
+        Massachusetts_Institute_of_Technology              2              2     99.9000000      0.0000000     99.9000000     99.9000000
+        Stanford_University                                2              2     96.9000000      0.0000000     96.9000000     96.9000000
+        -------------------------------------------------------------------------------------------------------------------------------
+
+
+Observation 1 : From the results it can be noticed that the qulaity of faculty has not much impact on the number of citations. 
+Observation 2 :  We can not specify on the rating of quality of faculty that leads to higher or lower citations as the mean varies. 

@@ -1,0 +1,17 @@
+
+  world_rank                        university_name                   country  total_score  year
+------------  -------------------------------------  ------------------------  -----------  ----
+           1  Harvard_University                     United_States_of_America         96.1  2016
+           1  Harvard_University                     United_States_of_America         96.1  2016
+           2  California_Institute_of_Technology     United_States_of_America           96  2016
+           1  Harvard_University                     United_States_of_America         95.8  2012
+           3  Massachusetts_Institute_of_Technology  United_States_of_America         95.6  2016
+           3  Massachusetts_Institute_of_Technology  United_States_of_America         95.6  2016
+           3  California_Institute_of_Technology     United_States_of_America         95.4  2012
+           4  Stanford_University                    United_States_of_America         94.9  2016
+           4  Stanford_University                    United_States_of_America         94.9  2016
+           4  Stanford_University                    United_States_of_America         94.9  2016
+           2  Stanford_University                    United_States_of_America         94.2  2012
+           2  Stanford_University                    United_States_of_America         94.2  2012
+           5  University_of_Cambridge                United_Kingdom                   92.8  2016
+

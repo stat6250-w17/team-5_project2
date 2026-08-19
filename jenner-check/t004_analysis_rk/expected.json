@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T02:10:00Z",
+  "_captured_run_id": "r_797a5ceee27a4263ba44c031feb24f78",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT $world_rank defined (3 ranges).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 4 variables",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

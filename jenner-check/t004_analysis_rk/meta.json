@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_analysis_rk",
+  "source_file": "STAT6250-01_w17-team-5_project2_data_analysis_by_RK.sas",
+  "source_blob_sha": "d69dbf1d64e79ce1086a60be4828f47f8863fcfd",
+  "source_commit": "bcb81dbfabbb712082de82016eb4e9b6d8fa6dfe",
+  "notes": "RK's three research questions (PROC PRINT of top-ranked universities for a given year, PROC PRINT with a user-defined $world_rank. character format and BY NOTSORTED world_rank year, PROC SUMMARY filtered to one country) run essentially unmodified. autoexec.sas inlines cwurData_raw_sorted / CWUR_Times_analytic_file from small sample DATALINES matching the real .xls column layout, with the same world_rank/national_rank character-type fix documented in t001's meta.json. One literal value in script.sas was adapted: RK's Research Question 3 filters where country='United States of Ame', a string truncated by upstream's own PROC IMPORT column-length inference on the real timesData.xls; this bundle's mock country values are untruncated tokens (United_States_of_America), so the filter uses the full value with the same intent (restrict to the US)."
+}
