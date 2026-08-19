@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_analysis_bp",
+  "source_file": "STAT6250-01_w17-team-5_project2_data_analysis_by_BP.sas",
+  "source_blob_sha": "f390776c9e5bd9280d0927b1f9c7bc5237344229",
+  "source_commit": "bcb81dbfabbb712082de82016eb4e9b6d8fa6dfe",
+  "notes": "BP's three research questions (PROC CORR with scatter plots on TimeData_analytic and Shanghai_analytic, plus PROC SGSCATTER matrix/compare plots) run unmodified. The host-dependent %include setup macro that loaded the data-preparation file was replaced with autoexec.sas, which inlines the same Shanghai_analytic/TimeData_analytic construction from small sample DATALINES matching the real .xls column layout (see t001's meta.json for the shared substitution rationale). PROC CORR and PROC SGSCATTER both produced real statistics and PNG/SVG graphics files against the sample data."
+}

@@ -1,0 +1,125 @@
+*******************************************************************************;
+**************** 80-character banner for column width reference ***************;
+* (set window width to banner width to calibrate line length to 80 characters *;
+*******************************************************************************;
+
+*
+This file uses the following analytic dataset to address several research
+questions regarding World Ranking University.
+
+Dataset Name: world_rank_file created in external file
+STAT6250-01_w17-team-5_project2_data_preparation.sas, which is assumed to be
+in the same directory as this file
+
+See included file for dataset properties
+;
+
+* --- Jenner compatibility note: the %include-based environmental setup
+  macro that upstream runs here (loading
+  STAT6250-01_w17-team-5_project2_data_preparation.sas from a host-dependent
+  path) has been replaced by this bundle's autoexec.sas, which builds the
+  same Shanghai_analytic / TimeData_analytic datasets from inline sample
+  data. Everything below this point is unmodified from
+  STAT6250-01_w17-team-5_project2_data_analysis_by_BP.sas;
+
+******************************************************************************
+*						Research Question #1
+******************************************************************************
+;
+title1
+"Research Question 1:Which University's scored highest ranking incompare to organizational population? Is there any correlation between highest total_score of Univesity and student to staff ratio?"
+;
+title2
+"Rationale: This will help investigate and determine the most contributing factor for the university ranking scheme."
+;
+title3 "Is there any correlation between University's highest total_score and student to staff ratio?"
+;
+footnote1
+"Observation1: Correlation plots reveal there are no strong correlations between highest total_score and student to staff ratio."
+;
+footnote2
+"Observation2: Correlation plot indicates 25% correlation between Total_score and student to staff ratio. For future work will be to add other regression techniques to model this dataset."
+;
+*/
+Methodology: Initially, proc print was used to evaluate overall raw data.
+Later once most contributing variables were determined. Data plotting techniques
+such as correlation and linear regression plots were used to anser this question.
+*/
+;
+proc corr data=TimeData_analytic nomiss
+  plots=scatter;
+  var total_score student_staff_ratio ;
+run;
+title;
+footnote;
+*******************************************************************************
+*					Research Question #2
+*******************************************************************************
+;
+title1
+"Research Question 2: Does highest total_score unniversity exhibits also largest publication?"
+;
+title2
+"Rationale: Perform exploratory analysis to reveal from data, if an university does more research and publishes then they rank highest."
+;
+footnote1
+"Observation1: Yes, various plots indicated that there is a very strong correlation between total_score and Publications."
+;
+footnote2
+"Observation2: Correlation plot indicates 83.20% correlation between Total_score and publications . For future work will be to add other regression techniques to model this dataset."
+;
+*/
+Methodology: Initially, proc print was used to evalauate overall raw data.
+Later once most contributing variables were determined. Data plotting techniques
+such as correlation and linear regression plots were used used to answer this question.
+*/
+;
+proc corr data=Shanghai_analytic nomiss
+	plots=scatter(alpha=.05 .01);
+ 	var total_score award ;
+run;
+
+
+title;
+footnote;
+*******************************************************************************
+*					Research Question # 3
+*******************************************************************************
+;
+title1
+"Research Question 3: What impacts the most in the University Ranking scheme? Which variable is the best predictor for the highest Univesity Rank(i.e hici,award,or alumni)?"
+;
+title2
+"Rationale: Determine the most contributing factor for the university ranking scheme."
+;
+footnote1
+"Observation 1: Analysis shows that the strongest predictor of universities highest ranking was based on the number of highly cited researchers."
+;
+footnote2
+"Observation2: Correlation plot indicates 87.10% correlation between Total_score and hici, 83.2% between Total_score and awards, 76.92 between total_score and alumni. Linear Regression plots shows 69.20% adjusted RSquare (indicates linearly fitted)."
+;
+footnote3
+"Observation3: Correlation plot indicates 62% correlation between Total_score and publication. For future work will be to add other regression techniques to model this dataset."
+;
+*/
+Methodology: Initially, proc print was used to evalauate overall raw data.
+Later once most contributing variables were determined. Data plotting
+techniques such as correlation,linear regression, and sgsscatter plots
+were used to answer this question.
+*/
+;
+proc sgscatter data=Shanghai_analytic;
+     matrix award publications hici alumni total_score/diagonal = (histogram);
+run;
+
+proc corr data=Shanghai_analytic nomiss
+  plots=scatter(alpha=.05 .01);
+  var total_score award hici alumni publications;
+run;
+
+proc sgscatter data=Shanghai_analytic;
+  compare x=total_score y=(publications hici alumni award);
+run;
+
+title;
+footnote;

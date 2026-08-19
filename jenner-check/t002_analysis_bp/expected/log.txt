@@ -1,0 +1,77 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA timesData_raw
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote timesData_raw (8 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA shanghaiData_raw
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote shanghaiData_raw (8 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=timesData_raw
+
+NOTE: Read 8 rows from timesData_raw.
+NOTE: Wrote timesData_raw_sorted (8 rows, 14 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=shanghaiData_raw
+
+NOTE: Read 8 rows from shanghaiData_raw.
+NOTE: Wrote shanghaiData_raw_sorted (8 rows, 11 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA Shanghai_analytic
+
+
+NOTE: Read 8 rows from shanghaiData_raw_sorted.
+NOTE: Wrote Shanghai_analytic (8 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA TimeData_analytic
+
+
+NOTE: Read 8 rows from timesData_raw_sorted.
+NOTE: Wrote TimeData_analytic (8 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question 1:Which University's scored highest ranking incompare to organizational population? Is there any correlation between highest total_score of Univesity and student to staff ratio?.
+NOTE: Option TITLE2 changed to Rationale: This will help investigate and determine the most contributing factor for the university ranking scheme..
+NOTE: Option TITLE3 changed to Is there any correlation between University's highest total_score and student to staff ratio?.
+NOTE: Option FOOTNOTE1 changed to Observation1: Correlation plots reveal there are no strong correlations between highest total_score and student to staff ratio..
+NOTE: Option FOOTNOTE2 changed to Observation2: Correlation plot indicates 25% correlation between Total_score and student to staff ratio. For future work will be to add other regression techniques to model this dataset..
+NOTE: PROC CORR data=TimeData_analytic
+
+NOTE: ODS plot written: corr_heatmap.spec.json
+NOTE: PROC CORR ODS Graphics generated.
+NOTE: Option TITLE changed to Research Question 2: Does highest total_score unniversity exhibits also largest publication?.
+NOTE: Option TITLE2 changed to Rationale: Perform exploratory analysis to reveal from data, if an university does more research and publishes then they rank highest..
+NOTE: Option FOOTNOTE1 changed to Observation1: Yes, various plots indicated that there is a very strong correlation between total_score and Publications..
+NOTE: Option FOOTNOTE2 changed to Observation2: Correlation plot indicates 83.20% correlation between Total_score and publications . For future work will be to add other regression techniques to model this dataset..
+NOTE: PROC CORR data=Shanghai_analytic
+
+NOTE: ODS plot written: corr_heatmap.spec.json
+NOTE: PROC CORR ODS Graphics generated.
+NOTE: Option TITLE changed to Research Question 3: What impacts the most in the University Ranking scheme? Which variable is the best predictor for the highest Univesity Rank(i.e hici,award,or alumni)?.
+NOTE: Option TITLE2 changed to Rationale: Determine the most contributing factor for the university ranking scheme..
+NOTE: Option FOOTNOTE1 changed to Observation 1: Analysis shows that the strongest predictor of universities highest ranking was based on the number of highly cited researchers..
+NOTE: Option FOOTNOTE2 changed to Observation2: Correlation plot indicates 87.10% correlation between Total_score and hici, 83.2% between Total_score and awards, 76.92 between total_score and alumni. Linear Regression plots shows 69.20% adjusted RSquare (indicates linearly fitted)..
+NOTE: Option FOOTNOTE3 changed to Observation3: Correlation plot indicates 62% correlation between Total_score and publication. For future work will be to add other regression techniques to model this dataset..
+NOTE: PROC SGSCATTER data=Shanghai_analytic
+
+NOTE: PROC SGSCATTER output written to: ./ods_output/sgscatter.svg
+NOTE: PROC CORR data=Shanghai_analytic
+
+NOTE: ODS plot written: corr_heatmap.spec.json
+NOTE: PROC CORR ODS Graphics generated.
+NOTE: PROC SGSCATTER data=Shanghai_analytic
+
+NOTE: PROC SGSCATTER output written to: ./ods_output/sgscatter.svg
